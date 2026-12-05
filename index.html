@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exclusive Calculator</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="stage">
+  <div class="calc" id="calc">
+    <div class="panel">
+
+      <header class="bar">
+        <button class="icon" id="histBtn" aria-label="History">⟲</button>
+        <span class="brand">CALCULATOR</span>
+        <button class="icon" id="themeBtn" aria-label="Theme">◐</button>
+      </header>
+
+      <div class="screen" id="screen">
+        <div class="expr" id="expr">&nbsp;</div>
+        <div class="value" id="value">0</div>
+      </div>
+
+      <div class="keys" id="keys">
+        <button data-a="clear" class="fn">AC</button>
+        <button data-a="del" class="fn" aria-label="Delete">⌫</button>
+        <button data-a="percent" class="fn">%</button>
+        <button data-a="op" data-v="÷" class="op">÷</button>
+
+        <button data-a="num" data-v="7">7</button>
+        <button data-a="num" data-v="8">8</button>
+        <button data-a="num" data-v="9">9</button>
+        <button data-a="op" data-v="×" class="op">×</button>
+
+        <button data-a="num" data-v="4">4</button>
+        <button data-a="num" data-v="5">5</button>
+        <button data-a="num" data-v="6">6</button>
+        <button data-a="op" data-v="−" class="op">−</button>
+
+        <button data-a="num" data-v="1">1</button>
+        <button data-a="num" data-v="2">2</button>
+        <button data-a="num" data-v="3">3</button>
+        <button data-a="op" data-v="+" class="op">+</button>
+
+        <button data-a="neg" class="fn">±</button>
+        <button data-a="num" data-v="0">0</button>
+        <button data-a="dot">.</button>
+        <button data-a="eq" class="eq">=</button>
+      </div>
+
+      <aside class="history" id="history">
+        <div class="h-head"><b>History</b><button class="link" id="clearHist">Clear</button></div>
+        <ul id="histList"></ul>
+      </aside>
+
+    </div>
+  </div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
